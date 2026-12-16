@@ -1,4 +1,4 @@
-"""Search local style references and turn public drawing briefs into a render list."""
+"""Search and validate style references or plan 3D miniatures."""
 
 import argparse
 import csv
@@ -70,7 +70,7 @@ def check(records):
         listed.add(image)
     if not listed or listed != set(IMAGES.rglob("*.png")):
         raise ValueError("The catalog and PNG folder differ.")
-    print(f"Checked {len(listed)} distinct 960 × 960 PNGs. Review 3D appearance visually.")
+    print(f"Checked {len(listed)} distinct 960 × 960 PNG references.")
 
 
 def plan(records, file):
@@ -93,10 +93,8 @@ def plan(records, file):
             raise ValueError(f"This skill renders 3D miniatures only. Check treatment on row {line}.")
         job = {
             "treatment": "3D",
-            "style": "Monochrome 3D scale miniature with fine Indic inlays, modeled surfaces, soft directional light and subtle contact shadow",
-            "review": "Check two signs of volume on the subject at 96 px and full size. Reject flat drawings.",
-            "output": key + ".png", "size": 960, "subject": subject,
-            "detail": detail, "basis": source,
+            "model": key + ".glb", "output": key + ".png", "size": 960,
+            "subject": subject, "detail": detail, "basis": source,
             "references": [records[r.casefold()]["image"] for r in refs],
         }
         if key in jobs and jobs[key] != job:
@@ -114,8 +112,8 @@ def main():
     search = commands.add_parser("find", help="Search subject, location, visual features or exact ID")
     search.add_argument("query", nargs="+")
     search.add_argument("--archive", action="store_true")
-    commands.add_parser("check", help="Check catalog membership, PNG framing, size and uniqueness")
-    batch = commands.add_parser("plan", help="Print one drawing job per distinct POI as JSON lines")
+    commands.add_parser("check", help="Check catalog coverage, PNG size and uniqueness")
+    batch = commands.add_parser("plan", help="Print one GLB and PNG job per ID as JSON lines")
     batch.add_argument("file", type=argparse.FileType("r", encoding="utf-8-sig"))
     args = parser.parse_args()
     try:

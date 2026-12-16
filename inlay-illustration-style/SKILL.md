@@ -1,10 +1,12 @@
 ---
 name: inlay-illustration-style
-description: Render Samir Kumar’s monochrome 3D miniatures with Indic inlays.
+description: Create Samir Kumar’s rotatable monochrome 3D miniatures with fine Indic inlays.
 ---
 
-**3D only.** Supply one [style reference](references/index.md) to the image generator. Match [real places](references/places.md) to verified photos. When recreating, measure proportions, counts and placement. Omit unrequested figures and props.
+Match one [style reference](references/index.md). Sculpt white porcelain and ebony on a thin ebony base inlaid with white diamonds. Bevel rims and recess glass. Taper sharp pre-Mughal Indic petals or lozenges around edges.
 
-Sculpt one silhouette in white porcelain and ebony. Look slightly down, nearly head-on. Bevel rims. Recess glass. Inlay pointed petals or lozenges along one edge, narrowing around corners. Light from upper left. Soften contact shadows on white. No lettering.
+Match [real subjects](references/places.md) to verified views. Model every visible surface, including the back and underside. Keep lighting and scale consistent. [Export](references/batches.md) an optimized GLB and transparent PNG preview.
 
-[Timeline and series](references/batches.md) bases are thin ebony inlaid with white diamonds. Export 960 × 960 PNGs with 8% margins. At 96 px, require two depth cues beyond the base. Rebuild flat results.
+- **Fidelity** — Recognizable at 96 px with accurate proportions.
+- **Geometry** — Convincing through a full 360° rotation.
+- **Performance** — Smooth interaction in light and dark modes.

@@ -1,7 +1,5 @@
-# Real places
+# Real subjects
 
-Use the supplied photo first. Otherwise find a clear, reusable photograph of the exact branch. Record the source URL, author, dimensions, terms and changes with the job. Keep private photos and visit records outside the library.
+Use the supplied photo as the primary view. Otherwise find a high-resolution image of the exact subject or branch. Verify sides and rear from other angles. Record sources, credits and usage terms with the job. Keep private photos outside the library.
 
-Send the photo first for geometry and a miniature second for style. Preserve viewpoint, crop, proportions, asymmetry, counts and overlaps. On a frontal view, show depth under eaves and behind glass.
-
-Compare three landmarks and the gaps between them at full size. Overlay at uniform scale where possible. Correct drift and disclose inferred surfaces. If the view is unverified, say so. Invent a view only for a conceptual brief.
+Match the camera, then overlay silhouettes at uniform scale. Preserve counts, spacing, asymmetry and openings. Disclose inferred surfaces. Invent views only for conceptual briefs.
