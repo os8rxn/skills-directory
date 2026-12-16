@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inlay Illustration Style"
+  short_description: "Create Indic monochrome 3D miniatures with fine inlays"
+  default_prompt: "Use $inlay-illustration-style to render this subject as a 3D miniature in my Indic monochrome style with fine, sharp inlays. Match the reference viewpoint for a real place."
